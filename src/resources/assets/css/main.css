@@ -8,11 +8,8 @@
 
 :root {
   --bg-color: #000000;
-  --body-color: #35353E;
+  --body-color: #2E2E32;
   --text-color: #EEEEEE;
-  --primary-color: #202035;
-  --hover-color: #202035;
-  --border-color: #EEEEEE;
 }
 
 html {
