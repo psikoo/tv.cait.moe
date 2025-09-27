@@ -1,0 +1,36 @@
+@import './reset.css';
+
+@font-face {
+  font-family: atkinson;
+  font-display: swap;
+  src: url(../fonts/atkinson.ttf);
+}
+
+:root {
+  --bg-color: #000000;
+  --body-color: #35353E;
+  --text-color: #EEEEEE;
+  --primary-color: #202035;
+  --hover-color: #202035;
+  --border-color: #EEEEEE;
+}
+
+html {
+  background-color: var(--body-color);
+  color: var(--text-color);
+  font-family: atkinson,sans-serif;
+  font-weight: normal;
+}
+
+body {
+  background-color: var(--body-color);
+}
+
+a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.tvText { font-family: Courier, monospace }
+
+.hidden { display: none !important; }

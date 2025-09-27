@@ -1,0 +1,8 @@
+.notIntractable {
+  user-select: none;
+  pointer-events: none;
+}
+
+.notSelectable {
+  user-select: none;
+}
