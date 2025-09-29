@@ -17,6 +17,6 @@ export default defineConfig({
   },
   base: '/out',
   build: {
-    outDir: '../out',
+    outDir: './out',
   }
 })
